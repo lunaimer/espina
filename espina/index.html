@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Espina Güzellik Merkezi</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Ana CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+        <!-- Sabit Navigasyon -->
+    <nav class="navbar transition" id="navbar">
+        <div class="nav-container">
+            <!-- Logo Alanı -->
+            <div class="logo">
+                <a href="#">Espina.</a>
+            </div>
+
+            <!-- Masaüstü Linkleri -->
+            <div class="nav-links desktop-links">
+                <a href="#hero" class="active">ANA SAYFA</a>
+                <a href="#services">HİZMETLER</a>
+                <a href="#subelerimiz">ŞUBELERİMİZ</a>
+                <a href="#hakkimizda">HAKKIMIZDA</a>
+                <a href="#randevu">RANDEVU</a>
+                <a href="#contact">İLETİŞİM</a>
+            </div>
+
+            <!-- Masaüstü CTA Butonu -->
+            <div class="nav-cta desktop-cta">
+                <a href="#randevu" class="btn btn-primary" style="border-radius: 30px; padding: 0.8rem 1.5rem;">RANDEVU AL</a>
+            </div>
+
+            <!-- Mobil Hamburger Butonu -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menüyü Aç">
+                <span class="ph ph-list"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobil Menü (Tam Ekran) -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <a href="#">Espina.</a>
+            </div>
+            <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Menüyü Kapat">
+                <span class="ph ph-x"></span>
+            </button>
+        </div>
+        
+        <div class="mobile-menu-links">
+            <a href="#hero">Ana Sayfa <span class="ph ph-caret-right"></span></a>
+            <a href="#services">Hizmetler <span class="ph ph-caret-right"></span></a>
+            <a href="#subelerimiz">Şubelerimiz <span class="ph ph-caret-right"></span></a>
+            <a href="#hakkimizda">Hakkımızda <span class="ph ph-caret-right"></span></a>
+            <a href="#randevu">Randevu <span class="ph ph-caret-right"></span></a>
+            <a href="#contact">İletişim <span class="ph ph-caret-right"></span></a>
+        </div>
+
+        <div class="mobile-menu-footer">
+            <a href="#randevu" class="btn btn-primary" style="width: 100%; border-radius: 30px;">RANDEVU AL</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- ==================== HERO ==================== -->
+                <!-- ==================== HERO ==================== -->
+        <section class="hero" id="hero">
+            <div class="hero-split">
+                
+                <!-- Sol Taraf: Yazılar -->
+                <div class="hero-text-side">
+                    <div class="hero-content">
+                        <span class="hero-subtitle fade-up">ESPİNA GÜZELLİK MERKEZİ</span>
+                        <h1 class="hero-title">
+                            <span class="block">Kendinizi</span>
+                            <span class="block"><em class="highlight">özel hissetmek</em></span>
+                            <span class="block">için.</span>
+                        </h1>
+                        <p class="hero-desc fade-up delay-1">
+                            Uzman ekibimizle saç, cilt ve tırnak bakımında kusursuzluğu keşfedin. 
+                            Size sadece kendinizi iyi hissedeceğiniz bir deneyim sunmak için buradayız.
+                        </p>
+                        <div class="hero-actions fade-up delay-2">
+                            <a href="#services" class="btn btn-primary">HİZMETLERİ KEŞFET</a>
+                            <a href="#randevu" class="btn btn-outline-dark">RANDEVU AL</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sağ Taraf: Fotoğraf ve Marka İmzası -->
+                <div class="hero-image-side">
+                    <div class="aura-glow aura-1"></div>
+                    <div class="aura-glow aura-2"></div>
+
+                    <img src="images/espina.webp" alt="Espina Güzellik Merkezi İç Mekan" loading="eager">
+                    
+                    <div class="hero-brand-badge">
+                        <span class="brand-title">ESPINA EXPERIENCE</span>
+                        <span class="brand-subtitle">Güzelliğinize ayrılan bir an.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== KAYAN YAZI ==================== -->
+        <section class="marquee terracotta-bg">
+            <div class="marquee-content">
+                <span>Saç Tasarımı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Saç Renklendirme</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Ombre & Balyaj</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Profosyonel Makyaj</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Cilt Bakımı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Manikür & Pedikür</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Protez Tırnak</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Gelin Saçı & Makyajı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Kaş & Kirpik Bakımı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Ağda</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Erkek Bakımı</span>
+                <span class="ph ph-sparkle"></span>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                <span>Saç Tasarımı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Saç Renklendirme</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Ombre & Balyaj</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Profosyonel Makyaj</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Cilt Bakımı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Manikür & Pedikür</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Protez Tırnak</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Gelin Saçı & Makyajı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Kaş & Kirpik Bakımı</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Ağda</span>
+                <span class="ph ph-sparkle"></span>
+                <span>Erkek Bakımı</span>
+                <span class="ph ph-sparkle"></span>
+            </div>
+        </section>
+
+        <!-- ==================== HİZMETLERİMİZ ==================== -->
+        <section class="services-section light-section" id="services">
+            <div class="container">
+                
+                <!-- 01 / ÜST BAŞLIK ALANI -->
+                <div class="services-header">
+                    <div class="services-header-left">
+                        <span class="services-overline">ESPİNA'DA GÜZELLİK</span>
+                        <h2 class="services-main-title">Her detayda kendinize özel bir dokunuş.</h2>
+                        <p class="services-desc">Güzellik ve bakım ihtiyaçlarınıza eşlik eden profesyonel uygulamaları keşfedin.</p>
+                    </div>
+                    <!-- Masaüstünde sağda, mobilde en altta görünecek bağlantı -->
+                    <div class="services-header-right desktop-only-link">
+                        <a href="hizmetler.html" class="link-arrow">Tüm Hizmetleri Keşfet <span class="ph ph-arrow-up-right"></span></a>
+                    </div>
+                </div>
+
+                <!-- HİZMET KARTLARI -->
+            <div class="services-grid">
+                <!-- 1. Kart: Saç Tasarımı -->
+                <a href="hizmetler.html#sac-tasarimi" class="service-card">
+                    <div class="service-card-img">
+                        <img src="images/sac.webp" alt="Saç Tasarımı" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-num">01 / SAÇ</span>
+                        <h3 class="service-title">Saç Tasarımı</h3>
+                        <p class="service-subtitle">Kesim, renklendirme ve bakım.</p>
+                    </div>
+                </a>
+
+                <!-- 2. Kart: Tırnak Bakımı -->
+                <a href="hizmetler.html#tirnak-bakimi" class="service-card">
+                    <div class="service-card-img">
+                        <img src="images/tirnak.webp" alt="Tırnak Bakımı" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-num">02 / TIRNAK</span>
+                        <h3 class="service-title">Tırnak Bakımı</h3>
+                        <p class="service-subtitle">Bakımlı ve zarif dokunuşlar.</p>
+                    </div>
+                </a>
+
+                <!-- 3. Kart: Makyaj ve Özel Gün -->
+                <a href="hizmetler.html#makyaj" class="service-card">
+                    <div class="service-card-img">
+                        <img src="images/makyaj.webp" alt="Makyaj ve Özel Gün" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-num">03 / MAKYAJ</span>
+                        <h3 class="service-title">Makyaj ve Özel Gün</h3>
+                        <p class="service-subtitle">Özel anlar için saç ve makyaj.</p>
+                    </div>
+                </a>
+
+                <!-- 4. Kart: Espina Berber -->
+                <a href="hizmetler.html#berber" class="service-card">
+                    <div class="service-card-img">
+                        <img src="images/berber.webp" alt="Espina Berber" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-num">04 / ERKEK BAKIMI</span>
+                        <h3 class="service-title">Espina Berber</h3>
+                        <p class="service-subtitle">Erkek bakımına özel deneyim.</p>
+                    </div>
+                </a>
+            </div>
+
+                <!-- Mobil İçin Alt Bağlantı -->
+                <div class="services-footer-link mobile-only-link">
+                    <a href="hizmetler.html" class="link-arrow">Tüm Hizmetleri Keşfet <span class="ph ph-arrow-up-right"></span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SAHİBİN NOTU ==================== -->
+        <section class="owner-note">
+            <div class="container">                
+                <!-- Arkada duran devasa dekoratif tırnak işareti -->
+                <span class="ph-fill ph-quotes bg-quote"></span>
+                <div class="owner-editorial-layout">                    
+                    <!-- Sol Taraf: Metin Kutusu -->
+                    <div class="owner-text-box fade-up">
+                        <span class="ph-fill ph-quotes quote-icon"></span>                        
+                        <h2 class="owner-lead">Bizim için güzellik, insanın kendine iyi bakması ve kendini iyi hissetmesidir.</h2>
+                        
+                        <p class="owner-body">
+                            Kapımızdan içeri giren her misafirimizin güler yüzle karşılanmasını, gönül rahatlığıyla hizmet almasını isteriz. Her birine kendi yakınımız gibi özen gösterir, işimizi severek ve hakkını vererek yaparız. Espina’da güzellik kadar, memnuniyet ve samimiyet de bizim için önemlidir.
+                        </p>
+                        
+                        <!-- YENİ EKLENEN: Kapanış Tırnağı -->
+                        <span class="ph-fill ph-quotes quote-icon quote-close"></span>
+                        
+                        <div class="owner-signature">— Espina Güzellik Merkezi</div>
+                    </div>
+                    <!-- Sağ Taraf: Asimetrik Görsel -->
+                    <div class="owner-image-box fade-up delay-1">
+                        <img src="images/espina1.webp" alt="Espina Güzellik Merkezi" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ŞUBELERİMİZ ==================== -->
+        <section class="branches-section light-section" id="subelerimiz">
+            <div class="container">
+                
+                <!-- Üst Başlık Alanı -->
+                <div class="branches-header fade-up">
+                    <span class="services-overline">ESPİNA YAKININIZDA</span>
+                    <h2 class="services-main-title">Her yerde, aynı özen.</h2>
+                    <p class="services-desc">Espina'yı keşfedin; size en uygun şubemizi bulun.</p>
+                </div>
+
+                <!-- Slider Ana Kapsayıcı -->
+                <div class="branches-slider-wrapper fade-up delay-1">
+                    
+                    <!-- Navigasyon Okları -->
+                    <button class="slider-btn prev-btn" id="branch-prev" aria-label="Önceki Şube">
+                        <span class="ph ph-arrow-left"></span>
+                    </button>
+                    <button class="slider-btn next-btn" id="branch-next" aria-label="Sonraki Şube">
+                        <span class="ph ph-arrow-right"></span>
+                    </button>
+
+                    <!-- Slider Rayı -->
+                    <div class="branches-track" id="branches-track">
+                        
+                        <!-- Şube 1 -->
+                        <a href="https://www.instagram.com/espinakuafor.esenyurt/" target="_blank" class="branch-card is-active">
+                            <div class="branch-img">
+                                <img src="images/3.webp" alt="Espina Kuaför Esenyurt" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Kuaför Esenyurt</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                        <!-- Şube 2 -->
+                        <a href="https://www.instagram.com/espinakuafor_ortaca/" target="_blank" class="branch-card">
+                            <div class="branch-img">
+                                <img src="images/2.jpg" alt="Espina Kuaför Ortaca" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Kuaför Ortaca</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                        <!-- Şube 3 -->
+                        <a href="https://www.instagram.com/espinakuaforavcilar/" target="_blank" class="branch-card">
+                            <div class="branch-img">
+                                <img src="images/1.jpg" alt="Espina Kuaför Avcılar" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Kuaför Avcılar</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                        <!-- Şube 4 -->
+                        <a href="https://www.instagram.com/espinakuafor.ottoman/" target="_blank" class="branch-card">
+                            <div class="branch-img">
+                                <img src="images/4.jpg" alt="Espina Kuaför Ottoman" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Kuaför Ottoman</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                        <!-- Şube 5 -->
+                        <a href="https://www.instagram.com/espinakuafor.beylikduzu/" target="_blank"  class="branch-card">
+                            <div class="branch-img">
+                                <img src="images/5.jpg" alt="Espina Kuaför Beylikdüzü" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Kuaför Beylikdüzü</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                        <!-- Şube 6 -->
+                        <a href="https://www.instagram.com/espinasacmakyaj/" target="_blank" class="branch-card">
+                            <div class="branch-img">
+                                <img src="images/6.jpg" alt="Espina Saç & Makyaj" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Saç & Makyaj</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                        <!-- Şube 7 -->
+                        <a href="https://www.instagram.com/espina.beauty/" target="_blank" class="branch-card">
+                            <div class="branch-img">
+                                <img src="images/7.jpg" alt="Espina Beauty" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Beauty</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                        <!-- Şube 8 -->
+                        <a href="https://www.instagram.com/berberespina/" target="_blank" class="branch-card">
+                            <div class="branch-img">
+                                <img src="images/8.png" alt="Espina Berber" loading="lazy">
+                            </div>
+                            <div class="branch-info">
+                                <h3 class="branch-name">Espina Berber</h3>
+                                <span class="branch-link">Şubeyi Keşfet <span class="ph ph-arrow-up-right"></span></span>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+                
+                <div class="slider-counter fade-up delay-2" id="branch-counter">01 / 08</div>
+            </div>
+        </section>
+
+                <!-- ==================== HAKKIMIZDA (Referans Görsel Birebir) ==================== -->
+        <section class="about-artistic-section" id="hakkimizda">
+            
+            <div class="container about-artistic-container">
+                
+                <!-- Sol Taraf: Başlık ve Metin -->
+                <div class="artistic-left-content fade-up">
+                    <span class="about-overline">✦ HAKKIMIZDA</span>
+                    <h2 class="artistic-title">Güzelliğin<br>farklı<br>dokunuşları.</h2>
+                    <div class="title-divider"></div>
+                    <p class="artistic-desc-left">
+                        Günlük stilinizin doğal zarafetinden en özel günlerinizin kusursuz hazırlıklarına kadar; her ihtiyaca yönelik çok yönlü hizmetler sunuyoruz. Burası, güzelliği sadece bir sonuç değil, kendinize ayırdığınız zamana değer katan bütünsel bir deneyim olarak gördüğünüz özel bir yaşam alanıdır.
+                    </p>
+                </div>
+
+                <!-- Orta: Görsel Kompozisyonu ve Süslemeler -->
+                <div class="artistic-center-composition fade-up delay-1">
+                    <!-- Sol Taraftaki Çiçek Süslemesi (SVG) -->
+
+                    <!-- Dikey Yazı -->
+                    <div class="artistic-vertical-text">
+                        DAİMA DAHA FAZLASI İÇİN
+                    </div>
+
+                    <!-- Büyük Görsel (Kubbemsi) -->
+                    <div class="artistic-main-image">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=1000" alt="Espina Saç Tasarımı" loading="lazy">
+                    </div>
+
+                    <!-- Küçük Görsel (Sağ Alta Bindirilmiş) -->
+                    <div class="artistic-small-image">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=600" alt="Espina Salon İç Mekan" loading="lazy">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- En Alt Kısım: 4'lü Özellik Alanı -->
+            <div class="container fade-up delay-2">
+                <div class="about-features-grid">
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon"><span class="ph ph-medal"></span></div>
+                        <h4 class="feature-title">UZMAN EKİP</h4>
+                        <p class="feature-desc">Alanında deneyimli profesyonellerle hizmet veriyoruz.</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon"><span class="ph ph-diamond"></span></div>
+                        <h4 class="feature-title">KALİTELİ ÜRÜNLER</h4>
+                        <p class="feature-desc">Sağlığınız ve güzelliğiniz için en iyi ürünleri tercih ediyoruz.</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon"><span class="ph ph-heart"></span></div>
+                        <h4 class="feature-title">KİŞİYE ÖZEL YAKLAŞIM</h4>
+                        <p class="feature-desc">Her danışanımızın ihtiyacına özel çözümler sunuyoruz.</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon"><span class="ph ph-sparkle"></span></div>
+                        <h4 class="feature-title">MODERN ALANLAR</h4>
+                        <p class="feature-desc">Rahat ve huzurlu bir atmosferde kendinizi özel hissedin.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ==================== RANDEVU BÖLÜMÜ (Görsel Tasarım) ==================== -->
+        <section class="randevu-section light-section" id="randevu">
+            
+            <!-- Arka Plan Çiçek/Kadın Silüeti İllüstrasyonu (SVG) -->
+            <svg class="randevu-bg-illustration" viewBox="0 0 500 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 150 100 C 250 150, 350 250, 300 400 C 250 550, 100 600, -50 650" stroke="rgba(183, 110, 121, 0.15)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M 200 250 C 300 300, 400 400, 350 550 C 300 700, 150 750, 0 800" stroke="rgba(183, 110, 121, 0.1)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+
+            <div class="container randevu-container">
+                
+                <div class="randevu-header fade-up">
+                    <!-- Üst Süsleme Çizgisi ve Yıldızı -->
+                    <div class="header-ornament">
+                        <div class="line"></div>
+                        <span class="star">✦</span>
+                        <div class="line"></div>
+                    </div>
+                    
+                    <span class="services-overline">RANDEVUNUZU PLANLAYIN</span>
+                    <h2 class="randevu-title">Bir sonraki güzellik anınız,<br><span class="italic-text">Espina'da.</span></h2>
+                    <p class="randevu-desc">Size uygun Espina şubesini seçin, randevunuzu kolayca planlayın.</p>
+                </div>
+
+                <div class="randevu-content fade-up delay-1">
+                    
+                    <!-- Soru Başlığı (Yanlarında Çizgilerle) -->
+                    <div class="randevu-question-wrapper">
+                        <div class="line"></div>
+                        <p class="randevu-question">HANGİ ŞUBEMİZİ TERCİH EDERSİNİZ?</p>
+                        <div class="line"></div>
+                    </div>
+                    
+                    <!-- Şube Seçim Alanı (3 Sütunlu) -->
+                    <div class="randevu-grid" id="randevu-grid">
+                        <!-- JS ile doldurulacak -->
+                    </div>
+
+                    <!-- Randevu Al Butonu ve Süslemeleri -->
+                    <div class="randevu-action-wrapper">
+                        <div class="action-ornament left">
+                            <span class="ph ph-plant"></span>
+                            <div class="line"></div>
+                            <span class="star">✦</span>
+                        </div>
+                        
+                        <button id="randevu-submit-btn" class="btn btn-primary randevu-btn" disabled>
+                            RANDEVU AL <span class="ph ph-arrow-right"></span>
+                        </button>
+                        
+                        <div class="action-ornament right">
+                            <span class="star">✦</span>
+                            <div class="line"></div>
+                            <span class="ph ph-plant"></span>
+                        </div>
+                    </div>
+
+                    <!-- Alt Metin -->
+                    <p class="randevu-footer-text">GÜZELLİK RUTİNİNİZ İÇİN DOĞRU ADRES</p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== MODAL (Bilgilendirme Penceresi) ==================== -->
+        <div class="custom-modal-overlay" id="randevu-modal">
+            <div class="custom-modal">
+                <button class="modal-close" id="modal-close-btn" aria-label="Kapat">&times;</button>
+                <h3 class="modal-title">Randevu sistemimiz hazırlanıyor.</h3>
+                <p class="modal-desc">Seçtiğiniz şube için online randevu bağlantısı eklendiğinde buradan kolayca randevunuzu planlayabileceksiniz.</p>
+                <button class="btn btn-primary modal-confirm-btn" id="modal-confirm-btn">Tamam</button>
+            </div>
+        </div>
+
+        <!-- ==================== İLETİŞİM SAYFASI (Şube & Harita Odaklı) ==================== -->
+        <section class="contact-page-section light-section" id="contact">
+            <div class="container">
+                
+                <!-- Giriş Alanı (Hero) -->
+                <div class="contact-header text-center fade-up">
+                    <span class="services-overline">ESPİNA İLE İLETİŞİM</span>
+                    <h2 class="contact-title">Size en yakın Espina'yı bulun.</h2>
+                    <p class="contact-desc">Şubelerimizin konumlarını inceleyin, iletişim bilgilerine ulaşın ve size uygun Espina ile kolayca bağlantı kurun.</p>
+                </div>
+
+                <!-- Ana İletişim Alanı (İki Sütun) -->
+                <div class="contact-main-grid fade-up delay-1">
+                    
+                    <!-- SOL SÜTUN: Şube Seçimi ve Bilgi Paneli -->
+                    <div class="contact-sidebar">
+                        
+                        <!-- Şube Seçim Listesi -->
+                        <div class="branch-list-wrapper">
+                            <h3 class="contact-subtitle">Şubelerimiz</h3>
+                            <div class="branch-select-list" id="contact-branch-list">
+                                <!-- JS ile doldurulacak -->
+                            </div>
+                        </div>
+
+                        <!-- Seçilen Şube Bilgi Paneli (Görseldeki Kart) -->
+                        <div class="branch-info-panel">
+                            <h3 class="branch-info-name" id="info-branch-name">Şube Seçiniz</h3>
+                            
+                            <!-- Adres -->
+                            <div class="info-block" id="info-address-block">
+                                <span class="ph ph-map-pin"></span>
+                                <p id="info-branch-address">Adres bilgisi için şube seçin.</p>
+                            </div>
+
+                            <!-- Telefon (Aramak İçin Tıkla) -->
+                            <div class="info-block" id="info-phone-block" style="display: none;">
+                                <span class="ph ph-phone"></span>
+                                <a href="#" id="info-branch-phone" class="info-link">Telefon</a>
+                            </div>
+
+                            <!-- WhatsApp -->
+                            <div class="info-block" id="info-wa-block" style="display: none;">
+                                <span class="ph ph-whatsapp-logo"></span>
+                                <a href="#" id="info-branch-wa" target="_blank" rel="noopener" class="info-link">WhatsApp ile İletişime Geç</a>
+                            </div>
+
+                            <!-- Instagram -->
+                            <div class="info-block" id="info-instagram-block" style="display: none;">
+                                <span class="ph ph-instagram-logo"></span>
+                                <a href="#" id="info-branch-instagram" target="_blank" rel="noopener" class="info-link">Instagram'da Görüntüle</a>
+                            </div>
+
+                            <!-- Yol Tarifi Butonu -->
+                            <div class="info-actions" id="info-actions" style="display: none;">
+                                <a href="#" id="info-branch-maps-link" target="_blank" rel="noopener" class="btn btn-outline-dark" style="width: 100%; margin-top: 10px;">Yol Tarifi Al</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- SAĞ SÜTUN: Harita -->
+                    <div class="contact-map-wrapper">
+                        <div class="map-container">
+                            <iframe id="branch-map" 
+                                    src="" 
+                                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer dark-section">
+        <div class="container">
+            
+            <!-- Üst Kısım: 4 Sütunlu Yapı -->
+            <div class="footer-top">
+                
+                <!-- Sütun 1: Logo ve Açıklama -->
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Espina.</a>
+                    <p class="footer-desc">Güzellik, bakım ve kişisel tarzı bir araya getiren modern bir deneyim.</p>
+                    
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+                            <span class="ph ph-instagram-logo"></span>
+                        </a>
+                        <a href="#" class="social-link" target="_blank" rel="noopener" aria-label="Facebook">
+                            <span class="ph ph-facebook-logo"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sütun 2: Hızlı Linkler -->
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">HIZLI LİNKLER</h4>
+                    <ul class="footer-list">
+                        <li><a href="#hero">Ana Sayfa</a></li>
+                        <li><a href="#services">Hizmetler</a></li>
+                        <li><a href="#subelerimiz">Şubelerimiz</a></li>
+                        <li><a href="#hakkimizda">Hakkımızda</a></li>
+                        <li><a href="#randevu">Randevu</a></li>
+                        <li><a href="#contact">İletişim</a></li>
+                    </ul>
+                </div>
+
+                <!-- Sütun 3: Hizmetler (Tıklanamaz Metinler) -->
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">HİZMETLER</h4>
+                    <ul class="footer-list">
+                        <li><span>Saç Tasarımı</span></li>
+                        <li><span>Tırnak Bakımı</span></li>
+                        <li><span>Makyaj</span></li>
+                        <li><span>Erkek Kuaförlüğü</span></li>
+                        <li><span>Gelin Paketi</span></li>
+                    </ul>
+                </div>
+
+                <!-- Sütun 4: İletişim -->
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">İLETİŞİM</h4>
+                    <ul class="footer-list contact-list">
+                        <li>
+                            <span class="ph ph-phone"></span>
+                            <a href="tel:+905000000000">+90 500 000 00 00</a>
+                        </li>
+                        <li>
+                            <span class="ph ph-envelope-simple"></span>
+                            <a href="mailto:info@espinaguzellik.com">info@espinaguzellik.com</a>
+                        </li>
+                        <li>
+                            <span class="ph ph-map-pin"></span>
+                            <span>Esenyurt, İstanbul, Türkiye</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Alt Kısım: Telif Hakkı ve Creator -->
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2026 Espina Güzellik Merkezi. Tüm Hakları Saklıdır. <span class="divider">|</span> Created by <span class="credit-link">MUTO YAZILIM</span>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Script'ler -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

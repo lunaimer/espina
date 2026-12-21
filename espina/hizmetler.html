@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hizmetlerimiz | Espina Güzellik Merkezi</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <!-- NAVBAR (Ana Sayfa ile Aynı) -->
+    <nav class="navbar transition" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Espina.</a></div>
+            <div class="nav-links desktop-links">
+                <a href="index.html">ANA SAYFA</a>
+                <a href="hizmetler.html" class="active">HİZMETLER</a>
+                <a href="index.html#subelerimiz">ŞUBELERİMİZ</a>
+                <a href="index.html#hakkimizda">HAKKIMIZDA</a>
+                <a href="index.html#randevu">RANDEVU</a>
+                <a href="index.html#contact">İLETİŞİM</a>
+            </div>
+            <div class="nav-cta desktop-cta">
+                <a href="index.html#randevu" class="btn btn-primary" style="border-radius: 30px; padding: 0.8rem 1.5rem;">RANDEVU AL</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menüyü Aç">
+                <span class="ph ph-list"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobil Menü (Tam Ekran) -->
+<div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="logo">
+            <a href="index.html">Espina.</a>
+        </div>
+        <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Menüyü Kapat">
+            <span class="ph ph-x"></span>
+        </button>
+    </div>
+    
+    <div class="mobile-menu-links">
+        <a href="index.html">Ana Sayfa <span class="ph ph-caret-right"></span></a>
+        <a href="hizmetler.html" class="active">Hizmetler <span class="ph ph-caret-right"></span></a>
+        <a href="index.html#subelerimiz">Şubelerimiz <span class="ph ph-caret-right"></span></a>
+        <a href="index.html#hakkimizda">Hakkımızda <span class="ph ph-caret-right"></span></a>
+        <a href="index.html#randevu">Randevu <span class="ph ph-caret-right"></span></a>
+        <a href="index.html#contact">İletişim <span class="ph ph-caret-right"></span></a>
+    </div>
+
+    <div class="mobile-menu-footer">
+        <a href="index.html#randevu" class="btn btn-primary" style="width: 100%; border-radius: 30px;">RANDEVU AL</a>
+    </div>
+</div>
+
+    <main>
+        <!-- HERO (Fotoğrafsız, Kısa ve Öz) -->
+        <section class="ref-hero">
+            <div class="ref-container text-center">
+                <div class="ref-hero-title-group justify-center">
+                    <div class="ref-line"></div>
+                    <span class="ref-overline">ESPİNA'DA HİZMETLER</span>
+                    <div class="ref-line"></div>
+                </div>
+                <h1 class="ref-main-title">Güzelliğinize eşlik eden dokunuşlar.</h1>
+                <p class="ref-hero-desc mx-auto">Saç tasarımından kişisel bakıma, özel gün hazırlıklarından profesyonel güzellik uygulamalarına kadar Espina'da sunulan hizmetleri keşfedin.</p>
+            </div>
+        </section>
+
+        <!-- HİZMET KARTLARI (10 Adet, Simetrik) -->
+        <section class="ref-services-grid-section">
+            <div class="ref-container">
+                <div class="ref-cards-grid">
+                    
+                    <!-- 01 Saç Tasarım -->
+                    <div class="ref-service-card" id="sac-tasarimi">
+                        <div class="ref-card-img"><img src="images/sacbakim.webp" alt="Saç Tasarım" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">01.</span>
+                            <h3 class="ref-card-title">Saç Tasarım</h3>
+                            <p class="ref-card-desc">Kişisel tarzınızı tamamlayan saç kesimi ve şekillendirme uygulamaları.</p>
+                        </div>
+                    </div>
+
+                    <!-- 02 Saç Bakım -->
+                    <div class="ref-service-card" id="sac-bakimi">
+                        <div class="ref-card-img"><img src="images/sacsekillendirme.webp" alt="Saç Bakım" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">02.</span>
+                            <h3 class="ref-card-title">Saç Bakım</h3>
+                            <p class="ref-card-desc">Daha güçlü ve parlak saçlar için profesyonel bakım çözümleri.</p>
+                        </div>
+                    </div>
+
+                    <!-- 03 Saç Renklendirme -->
+                    <div class="ref-service-card" id="sac-renklendirme">
+                        <div class="ref-card-img"><img src="images/sacboyama.webp" alt="Saç Renklendirme" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">03.</span>
+                            <h3 class="ref-card-title">Saç Renklendirme</h3>
+                            <p class="ref-card-desc">Komple boyama, röfle, balyaj ve ombre ile saçınıza yeni bir enerji.</p>
+                        </div>
+                    </div>
+
+                    <!-- 04 Saç Kaynak -->
+                    <div class="ref-service-card" id="sac-kaynak">
+                        <div class="ref-card-img"><img src="images/sackaynak.webp" alt="Saç Kaynak" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">04.</span>
+                            <h3 class="ref-card-title">Saç Kaynak</h3>
+                            <p class="ref-card-desc">Hayalinizdeki uzunluk ve hacme doğal görünümlü kaynaklarla ulaşın.</p>
+                        </div>
+                    </div>
+
+                    <!-- 05 Tırnak Bakımı -->
+                    <div class="ref-service-card" id="tirnak-bakimi">
+                        <div class="ref-card-img"><img src="images/proteztirnak.webp" alt="Tırnak Bakımı" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">05.</span>
+                            <h3 class="ref-card-title">Tırnak Bakımı</h3>
+                            <p class="ref-card-desc">Manikür, pedikür, kalıcı oje ve şık tırnak tasarımlarıyla ellerinizde zarafet.</p>
+                        </div>
+                    </div>
+
+                    <!-- 06 Makyaj ve Özel Gün -->
+                    <div class="ref-service-card" id="makyaj">
+                        <div class="ref-card-img"><img src="images/ozelgunmakyaj.webp" alt="Makyaj ve Özel Gün" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">06.</span>
+                            <h3 class="ref-card-title">Makyaj ve Özel Gün</h3>
+                            <p class="ref-card-desc">Gelin makyajı, davet ve özel günler için kusursuz bir görünüm.</p>
+                        </div>
+                    </div>
+
+                    <!-- 07 Kaş ve Kirpik Bakımı -->
+                    <div class="ref-service-card" id="kas-kirpik">
+                        <div class="ref-card-img"><img src="images/kaskirpik.webp" alt="Kaş ve Kirpik Bakımı" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">07.</span>
+                            <h3 class="ref-card-title">Kaş ve Kirpik Bakımı</h3>
+                            <p class="ref-card-desc">Kaş şekillendirme ve kirpik uygulamalarıyla yüz ifadenize doğal dokunuşlar.</p>
+                        </div>
+                    </div>
+
+                    <!-- 08 Ağda ve İp Epilasyon -->
+                    <div class="ref-service-card" id="agda">
+                        <div class="ref-card-img"><img src="images/agdaepilasyon.webp" alt="Ağda ve İp Epilasyon" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">08.</span>
+                            <h3 class="ref-card-title">Ağda ve İp Epilasyon</h3>
+                            <p class="ref-card-desc">Pürüzsüz bir cilt için bölgesel ağda ve ip uygulamaları.</p>
+                        </div>
+                    </div>
+
+                    <!-- 09 Cilt Bakımı -->
+                    <div class="ref-service-card" id="cilt-bakimi">
+                        <div class="ref-card-img"><img src="images/skincare.webp" alt="Cilt Bakımı" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">09.</span>
+                            <h3 class="ref-card-title">Cilt Bakımı</h3>
+                            <p class="ref-card-desc">Cildinizin ihtiyacına yönelik derinlemesine temizlik ve yenileyici bakım çözümleri.</p>
+                        </div>
+                    </div>
+
+                    <!-- 10 Erkek Bakımı -->
+                    <div class="ref-service-card" id="erkek-bakimi">
+                        <div class="ref-card-img"><img src="images/erkekbakim.webp" alt="Erkek Bakımı" loading="lazy"></div>
+                        <div class="ref-card-content">
+                            <span class="ref-card-num">10.</span>
+                            <h3 class="ref-card-title">Erkek Bakımı</h3>
+                            <p class="ref-card-desc">Modern ve klasik kesim seçenekleriyle saç ve sakal bakımında profesyonel dokunuş.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ALT CTA -->
+        <section class="ref-cta-section">
+            <div class="ref-container text-center">
+                <span class="ref-overline">ESPİNA İLE KENDİNİZE ZAMAN AYIRIN</span>
+                <h2 class="ref-cta-title">Size uygun hizmeti keşfedin.</h2>
+                <p class="ref-cta-desc">Güzellik ve bakım ihtiyaçlarınız için Espina şubelerini keşfedin.</p>
+                <a href="index.html#subelerimiz" class="ref-cta-btn">Şubelerimizi Keşfedin <span class="ph ph-arrow-right"></span></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER (Ana Sayfa ile Aynı) -->
+    <footer class="footer dark-section">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">Espina.</a>
+                    <p class="footer-desc">Güzellik, bakım ve kişisel tarzı bir araya getiren modern bir deneyim.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link"><span class="ph ph-instagram-logo"></span></a>
+                        <a href="#" class="social-link"><span class="ph ph-facebook-logo"></span></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">HIZLI LİNKLER</h4>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="hizmetler.html">Hizmetler</a></li>
+                        <li><a href="index.html#subelerimiz">Şubelerimiz</a></li>
+                        <li><a href="index.html#hakkimizda">Hakkımızda</a></li>
+                        <li><a href="index.html#randevu">Randevu</a></li>
+                        <li><a href="index.html#contact">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">HİZMETLER</h4>
+                    <ul class="footer-list">
+                        <li><span>Saç Tasarımı</span></li>
+                        <li><span>Tırnak Bakımı</span></li>
+                        <li><span>Makyaj</span></li>
+                        <li><span>Cilt Bakımı</span></li>
+                        <li><span>Erkek Kuaförlüğü</span></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">İLETİŞİM</h4>
+                    <ul class="footer-list contact-list">
+                        <li><span class="ph ph-phone"></span><a href="tel:+905000000000">+90 500 000 00 00</a></li>
+                        <li><span class="ph ph-envelope-simple"></span><a href="mailto:info@espinaguzellik.com">info@espinaguzellik.com</a></li>
+                        <li><span class="ph ph-map-pin"></span><span>Esenyurt, İstanbul, Türkiye</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Espina Güzellik Merkezi. Tüm Hakları Saklıdır. <span class="divider">|</span> Created by <span class="credit-link">MUTO YAZILIM</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scriptler -->
+    <script src="script.js"></script>
+</body>
+</html>
